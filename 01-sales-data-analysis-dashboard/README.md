@@ -13,7 +13,8 @@ End-to-end **Data Analytics** project analyzing 5,000+ Indian e-commerce transac
 | `indian_ecommerce_sales_5k_raw.csv` | Raw e-commerce sales dataset (`5,075` rows × `13` columns) |
 | `indian_ecommerce_sales_5k_cleaned.csv` | Cleaned & feature-engineered dataset (`4,954` rows × `16` columns) ready for Power BI |
 | `sales_analysis.ipynb` | Executed Jupyter Notebook (`21` code cells, `5` embedded charts, `0` errors) |
-| `Sales_Data_Analysis_Comprehensive_Report.pdf` | 53-page comprehensive report with line-by-line code explanations, KPI tables, insights, and a complete Power BI implementation guide |
+| `Sales_Data_Analysis_Project_Report.pdf` | 6-page project report (Executive Summary, Cleaning Pipeline, 5 Visual Charts & 6 Business Insights) |
+| `Sales_Data_Analysis_Presentation.pptx` | 9-slide presentation deck summarizing KPIs, visual findings, Power BI design & recommendations |
 
 ---
 
@@ -99,7 +100,7 @@ The notebook generates **5 publication-ready Matplotlib charts (`150 dpi`)**:
 ---
 
 ## 5. 🖥️ Power BI Dashboard Blueprint
-Full step-by-step instructions and all 13 exact DAX formulas are documented in `Sales_Data_Analysis_Comprehensive_Report.pdf`. Summary of the architecture:
+Summary of the Power BI semantic model and visual architecture built on the cleaned dataset:
 
 - **Data Loading:** Import `indian_ecommerce_sales_5k_cleaned.csv` as table `Sales` (verify data types: `order_date` = Date, `net_sales_inr` = Fixed Decimal, `quantity` = Whole Number).
 - **Data Modeling:**
